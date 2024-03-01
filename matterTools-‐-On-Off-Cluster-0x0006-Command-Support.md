@@ -1,8 +1,8 @@
+### Install Notes:
 This posting explains how to use the matterTools On/Off Cluster library.
 
 The On/Off tools library is found in the file "matterTools.OnOffClusterTools0x0006.groovy" at the github site below.
 
-### Install Notes:
 Use of this library requires including:
 1.    matterTools.endpointAndChildDeviceTools . This is needed for getEndpointIdInt() method if you have not defined your own!
 
