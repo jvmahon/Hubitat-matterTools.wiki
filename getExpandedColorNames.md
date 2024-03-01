@@ -6,7 +6,7 @@ The color name tools library is found in the file "matterTools.getExpandedColorN
 # 1. Methods
 This library implements a replacement for Hubitat's convertHueToGenericColorName function . This expands on Hubitat's built-in methods to provide for a greatly expanded list of color names that are determined based on Hue, Saturation, and Brightness or on RGB.  The library implements a nearest-neighbor search algorithm to find the closest defined color for a set of RGB values.
 
-Color names are from the list here: https://gist.github.com/XiaoxiaoLi/8031146 
+Color names and values are standard "internet" colors, found here: https://www.csscolorsapi.com/ with the following modifications: (1) Where the original color name was in "camel" case, I've added a separating space, and (2)  where there were duplicate entries at https://www.csscolorsapi.com/  due to different spellings of grey ("grey" and "gray"), the choice of "gray" has been used and the duplicate "grey" was removed).
 
 Comments in the file show where color names match values specified in the Matter specifications.
 
