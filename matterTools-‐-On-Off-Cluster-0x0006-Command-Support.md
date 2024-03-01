@@ -1,4 +1,4 @@
-This posting explains how to use the On/Off Cluster library from my matterTools library files.
+This posting explains how to use the matterTools On/Off Cluster library.
 
 The On/Off tools library is found in the file "matterTools.OnOffClusterTools0x0006.groovy" at the github site below.
 
