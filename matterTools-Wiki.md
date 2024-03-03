@@ -9,15 +9,17 @@ Welcome to the Hubitat-matterTools wiki!
 ## 2.1 [matterTools ‐ Identify Cluster 0x0003 Command Support](https://github.com/jvmahon/Hubitat-matterTools/wiki/matterTools-%E2%80%90-Identify-Cluster-0x0003-Command-Support)
 * A set of methods that provide for control of the Identify cluster.
 
-## 2.2 [matterTools - Color Cluster 0x300 Command Support](https://github.com/jvmahon/Hubitat-matterTools/wiki/matterTools-%E2%80%90-Color-Cluster-0x0300-Command-Support)
-* A set of methods that provide for enhanced control of the Color Control cluster.
-
-## 2.3 [matterTools ‐ Level Cluster 0x0008 Command Support](https://github.com/jvmahon/Hubitat-matterTools/wiki/matterTools-‐-Level-Cluster-0x0008-Command-Support)
-* A set of methods that provide for enhanced control of the Level cluster.
-
-## 2.4 [matterTools ‐ On Off Cluster 0x0006 Command Support](https://github.com/jvmahon/Hubitat-matterTools/wiki/matterTools-%E2%80%90-On-Off-Cluster-0x0006-Command-Support)
+## 2.2  [matterTools ‐ On Off Cluster 0x0006 Command Support](https://github.com/jvmahon/Hubitat-matterTools/wiki/matterTools-%E2%80%90-On-Off-Cluster-0x0006-Command-Support)
 * A set of methods that provide for enhanced control of the On/Off cluster.
 
+
+## 2.3  [matterTools ‐ Level Cluster 0x0008 Command Support](https://github.com/jvmahon/Hubitat-matterTools/wiki/matterTools-‐-Level-Cluster-0x0008-Command-Support)
+* A set of methods that provide for enhanced control of the Level cluster.
+
+
+## 2.4  [matterTools - Color Cluster 0x300 Command Support](https://github.com/jvmahon/Hubitat-matterTools/wiki/matterTools-%E2%80%90-Color-Cluster-0x0300-Command-Support)
+* A set of methods that provide for enhanced control of the Color Control cluster.
+
 # 3. Miscellaneous
-## 3.1 [getExpandedColorNames](getExpandedColorNames)
+## 3.1  [getExpandedColorNames](getExpandedColorNames)
 * Methods to provide for a broader range of color names from hue / saturation / level values.
