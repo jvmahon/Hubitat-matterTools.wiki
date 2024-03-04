@@ -49,7 +49,7 @@ return colorNames.min { (inputs.r - it.r)**2 + (inputs.g - it.g)**2 + (inputs.b 
 `````
 This single line takes every entry in the colorNames List and computes a distance between the RGB supplied to the function (inputs.r, inputs.g, inputs.b) and a particular color name in the colorNames list (using its values it.r, it.g, it.b)).  The colorNames color entry with minimum distance is then determined by the min function and that color's name is returned.
 
-Note that, for efficiency, it is not necessary to apply the Squareroot to the distance formula since simply comparing the  (R1-r2) ^2 + (G1-g2)^2 + (B1-b2)^2  portions will give the same "minimal" value as if you had taken the square root of all of these and compared that. Thus, for efficiency, the sqrt calculation was left out.
+Note that, for efficiency, it is not necessary to apply the Squareroot to the distance formula since simply comparing the  (R1-r2) ^2 + (G1-g2)^2 + (B1-b2)^2  portions will identify the same "minimal" value as if you had taken the square root of all of these and compared that. Thus, for efficiency, the sqrt calculation was left out.
 
 # 3.  Location of Library
 https://github.com/jvmahon/Hubitat-matterTools/blob/main/matterTools.getExpandedColorNames.groovy
