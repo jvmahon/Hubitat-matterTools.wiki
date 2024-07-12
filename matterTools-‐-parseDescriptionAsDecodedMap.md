@@ -38,4 +38,4 @@ In general, this parser will decoded to the Matter datatypes as specified in the
 * Octet strings will decode to byte arrays.  So if you just log the octet string, you'll get negative numbers!  You'll generally want to log your Octet strings by converting them to Hex (many example methods can be found via google).
 
 # 4.  Location of Library
-https://github.com/jvmahon/Hubitat-matterTools/blob/main/matterTools.getExpandedColorNames.groovy
+https://github.com/jvmahon/Hubitat-matterTools/blob/main/matterTools.parseDescriptionAsDecodedMap.groovy"
