@@ -3,7 +3,7 @@ Welcome to the Hubitat-matterTools wiki!
 # 1. Matter Development Tools (not cluster specific)
 
 ## 1.1 [matterTools ‐ parseDescriptionAsDecodedMap](https://github.com/jvmahon/Hubitat-matterTools/wiki/matterTools-%E2%80%90-parseDescriptionAsDecodedMap)
-* A set of methods that provide for a more complete parsing and decoding of matter attribute reports. If you hate figuring out how to convert a hex string to the correct Matter data types, these methods are for you!
+* A set of methods that provide for a more complete parsing and decoding of matter attribute reports. If you hate figuring out how to convert an ASN.1 hex string to the correct Matter data types, these methods are for you!
 
 # 2. Matter Cluster Controls
 ## 2.1 [matterTools ‐ Identify Cluster 0x0003 Command Support](https://github.com/jvmahon/Hubitat-matterTools/wiki/matterTools-%E2%80%90-Identify-Cluster-0x0003-Command-Support)
